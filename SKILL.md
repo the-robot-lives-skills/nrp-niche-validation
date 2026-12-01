@@ -1,7 +1,7 @@
 ---
 name: nrp-niche-validation
 description: >
-  Executable run plan (noizu.run-plan/v1) that produces a scored, evidence-backed niche
+  Executable run plan (nrp.run-plan/v1) that produces a scored, evidence-backed niche
   shortlist for a market space: discovery → screening → deep-dive → validation → ranked
   shortlist, gated by a bundled scorecard over the six-dimension weighted scoring
   framework. Run it with the run-planner runner; do not execute milestones ad hoc.
@@ -15,7 +15,7 @@ skill's five-phase workflow into an executable run — every candidate cites a d
 source, every elimination names its constraint, every finalist carries quoted
 primary-signal evidence, and the final ranking is arithmetic, not vibes.
 
-The normative contract is `plan.yaml` (schema `noizu.run-plan/v1`). The runner validates
+The normative contract is `plan.yaml` (schema `nrp.run-plan/v1`). The runner validates
 it, collects inputs, executes steps in order, enforces milestone gates, and supports
 crash-safe resume.
 

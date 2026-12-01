@@ -1,6 +1,6 @@
 # nrp-niche-validation
 
-Executable run plan (noizu.run-plan/v1) that produces a scored, evidence-backed niche shortlist for a market space: discovery → screening → deep-dive → validation → ranked shortlist, gated by a bundled scorecard over the six-dimension weighted scoring framework.
+Executable run plan (nrp.run-plan/v1) that produces a scored, evidence-backed niche shortlist for a market space: discovery → screening → deep-dive → validation → ranked shortlist, gated by a bundled scorecard over the six-dimension weighted scoring framework.
 
 ## Install
 
